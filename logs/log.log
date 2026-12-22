@@ -1,0 +1,15 @@
+[START RUN: C:\Users\debra\video_business\davinci\scripts]
+2025-09-24 20:43:49 - DaVinciResolveAutomation - ERROR - [_log_with_context:511] - [config_manager.py | Config | check_file_path] Config file does not exist in path: config\config_template.py
+2025-09-24 20:43:49 - DaVinciResolveAutomation - ERROR - [_log_with_context:511] - [davinci_logger.py | DVRLoggerMixin | _custom_excepthook] UNHANDLED EXCEPTION: <traceback object at 0x000002031D3A2800>
+2025-09-24 20:43:49 - DaVinciResolveAutomation - INFO - [_log_with_context:511] - [davinci_logger.py | DVRLoggerMixin | __cleanup__] Execution Summary: Status= 'Completed', Duration=0.00s
+2025-09-24 20:43:49 - DaVinciResolveAutomation - INFO - [_log_with_context:511] - [davinci_logger.py | DVRLoggerMixin | __cleanup__] [END RUN: C:\Users\debra\video_business\davinci\scripts]
+[START RUN: C:\Users\debra\video_business\davinci\scripts]
+2025-09-24 20:44:23 - DaVinciResolveAutomation - ERROR - [_log_with_context:511] - [config_manager.py | Config | check_file_path] Config file does not exist in path: configs\velvet_cacao_config.py
+2025-09-24 20:44:23 - DaVinciResolveAutomation - ERROR - [_log_with_context:511] - [davinci_logger.py | DVRLoggerMixin | _custom_excepthook] UNHANDLED EXCEPTION: <traceback object at 0x00000215FEB8E7C0>
+2025-09-24 20:44:23 - DaVinciResolveAutomation - INFO - [_log_with_context:511] - [davinci_logger.py | DVRLoggerMixin | __cleanup__] Execution Summary: Status= 'Completed', Duration=0.00s
+2025-09-24 20:44:23 - DaVinciResolveAutomation - INFO - [_log_with_context:511] - [davinci_logger.py | DVRLoggerMixin | __cleanup__] [END RUN: C:\Users\debra\video_business\davinci\scripts]
+[START RUN: C:\Users\debra\video_business\davinci\scripts]
+2025-09-24 22:25:23 - DaVinciResolveAutomation - ERROR - [_log_with_context:511] - [scripts.config_manager.py | InitializationConfig | scripts.config_manager.py | Config | _check_file_path] Config file does not exist in path: ../config/config_template.py
+2025-09-24 22:25:23 - DaVinciResolveAutomation - ERROR - [_log_with_context:511] - [scripts.davinci_logger.py | DVRLoggerMixin | _custom_excepthook] UNHANDLED EXCEPTION: <traceback object at 0x0000020886842C80>
+2025-09-24 22:25:23 - DaVinciResolveAutomation - INFO - [_log_with_context:511] - [scripts.davinci_logger.py | DVRLoggerMixin | __cleanup__] Execution Summary: Status= 'Completed', Duration=0.00s
+2025-09-24 22:25:23 - DaVinciResolveAutomation - INFO - [_log_with_context:511] - [scripts.davinci_logger.py | DVRLoggerMixin | __cleanup__] [END RUN: C:\Users\debra\video_business\davinci\scripts]
